@@ -1,0 +1,11 @@
+{
+ "v": "3.96db7f",
+ "n": 3,
+ "files": {
+  "index.html": "a10e30acda20fb7b75b089eaa55c4964c39e561c9e59aaed968dbdf9785dcfa5",
+  "peerjs.min.js": "7604d8c31bec4f134b0d15c2d80b1d095ea18af005354f439f14291fcd7b4168",
+  "icon-192.png": "bb4601c55d1054b060e592d54e165a8e7baa18ee470e90706ce4052856775d83",
+  "icon-512.png": "828dc155b2307bceca747d94db4a46a74b44306f553625e57f03ff436d4a99af",
+  "icon-180.png": "5d32a3d8863acfab7fd9747fa831153212e4d16dbdf67604f3a458da0c37289b"
+ }
+}
