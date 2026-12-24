@@ -36,6 +36,7 @@ i.i{display:inline-block;width:20px;height:20px;background:center/contain no-rep
 .mb{background:#1c1730e0;border:3px solid;border-color:#a79a7a #6d6250 #3c3428 #6d6250;box-shadow:0 0 0 2px var(--ink);min-height:44px;padding:4px 14px 7px;font-size:25px;line-height:1;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%}.mb small{font-size:19px;color:var(--soft);text-align:right}.mb.r{background:#a01624;border-color:var(--g1) var(--g2) var(--g3) var(--g2)}.mb.r small{color:#ffd8c8}.mb.y{background:#6b4a14;border-color:var(--g1) var(--g2) var(--g3) var(--g2)}.mb:active{transform:translateY(2px)}.mb.hot::after{content:"";width:11px;height:11px;background:var(--sun);box-shadow:0 0 0 2px var(--ink)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 #mtr{position:absolute;right:calc(16px + var(--sr));top:calc(14px + var(--st));display:grid;gap:8px;justify-items:end}#mtr p{font-size:20px;color:var(--paper)}
+.two .mb{white-space:nowrap;padding-inline:11px;font-size:24px}#menu{grid-template-columns:clamp(268px,31%,330px)}
 /* màn hình phụ */
 #scr{position:absolute;inset:0;background:#0b0716b0;padding:calc(7px + var(--st)) calc(12px + var(--sr)) calc(8px + var(--sb)) calc(12px + var(--sl));display:grid;grid-template-rows:auto 1fr;gap:9px}
 .tb{display:flex;align-items:center;gap:14px;background:#0b071699;margin:0 -12px;padding:1px 14px 3px}.tb h2{font-size:32px;line-height:1;flex:1}
@@ -1159,7 +1160,7 @@ function menuDraw(){ox=oy=0;X.imageSmoothingEnabled=false;X.drawImage(skyI(),0,0
  for(const o of l)at(shad(o.m?19:15),o.x-(o.m?9:7),o.y+5);for(const o of l)if(o.c){const t=Math.sin(clock*4+o.x);who(o.c,o.x,o.y,false,0,t>0?.5:0)}else{const im=mon(o.m,0,o.i&1)[Math.sin(clock*5+o.i)>.2?1:0],lf=SPR&&VAR[o.m]&&o.m!=='snow'&&o.m!=='kram';put(im,o.x-im.width/4,o.y+9-im.height/2,.5,!lf)}Q=Q0;
  X.imageSmoothingEnabled=true;for(let i=0;i<6;i++){const r=60+i*12,x=((i*.29+clock*.008*(1+i*.3))%1.3-.15)*W;X.globalAlpha=.16;X.drawImage(rad(128,'#e8b8c0',[[0,.6],[.5,.25],[1,0]]),(x-r*1.6)*Q,(H*.84-r*.5)*Q,r*3.2*Q,r*Q)}X.globalAlpha=1;X.imageSmoothingEnabled=false;snowF()}
 /* ================= GIAO DIỆN ================= */
-const WEB=(location.protocol==='https:'||location.hostname==='localhost')&&!window.claude,APP=!!window.meoApp,SITE='https://veckhoa.github.io/meo-sinh-ton/',VER='3.96db7f',ic=k=>`<i class="i" data-i="${k}"></i>`,ib=k=>`<span class="ib">${ic(k)}</span>`,ms=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'),n2=v=>(+v.toFixed(2)+'').replace('.',','),cap1=s=>s[0].toUpperCase()+s.slice(1);
+const WEB=(location.protocol==='https:'||location.hostname==='localhost')&&!window.claude,APP=!!window.meoApp,SITE='https://veckhoa.github.io/meo-sinh-ton/',VER='4.4df75a',ic=k=>`<i class="i" data-i="${k}"></i>`,ib=k=>`<span class="ib">${ic(k)}</span>`,ms=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'),n2=v=>(+v.toFixed(2)+'').replace('.',','),cap1=s=>s[0].toUpperCase()+s.slice(1);
 const btn=(a,t,c='',k='',o='')=>`<button class="bt ${c}" data-a="${a}" data-k="${k}" ${o}>${t}</button>`;
 let tt;function toast(s){T($('toast'),s);$('toast').className='s';clearTimeout(tt);tt=setTimeout(()=>$('toast').className='',2800)}
 function banner(t,m=900){T($('ban'),t);$('ban').className='sh s';clearTimeout(banner.t);banner.t=setTimeout(()=>$('ban').className='sh',m)}
