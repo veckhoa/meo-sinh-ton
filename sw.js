@@ -1,5 +1,5 @@
 /* Mèo Sinh Tồn: lưu sẵn game để mở không cần mạng, luôn thử lấy bản mới trước */
-const C='meo-sinh-ton-20.e92078',F=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-180.png','peerjs.min.js','vfx-1.webp','vfx-2.webp','vfx-3.webp'];
+const C='meo-sinh-ton-21.c66c47',F=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-180.png','peerjs.min.js','vfx-1.webp','vfx-2.webp','vfx-3.webp'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('meo-sinh-ton-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||u.pathname.endsWith('version.json'))return;
