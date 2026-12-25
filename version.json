@@ -1,6 +1,6 @@
 {
- "v": "23.0b8c6f",
- "n": 23,
+ "v": "24.fe599e",
+ "n": 24,
  "files": {
   "c-00.webp": "74c8ddbecfe7ac4027f32f8e75acb1d58d4f87a40f480b3c702eb63a9b7389f9",
   "c-01.webp": "494935d0004d3816779c4dc829b9f6157528c06a3bfdb96821c409470c29bd40",
@@ -268,7 +268,7 @@
   "trum-2.mp3": "ec7c14b7fc06f4ca0a475882607c12e08d824e83ce66b4beadbaede0d776246f",
   "trum-3.mp3": "ea0b46e98b0d70a849a491360eb402b7acc6e6db781d3a2d8c61aa8c44450ff2",
   "trum-4.mp3": "c5134904a1691b74aa10219c14a61cb26e21070259ae86aecfd9ff9d95dcbf5e",
-  "index.html": "5e7ec6fa2ac84ba6358e0cc55f8aef96e09be71421724d24a2aa52c75529deb5",
+  "index.html": "d75d19a4ea02f51fd68f4a1303d0bff700b38c18e63b4dd46ea7202ecffde21d",
   "peerjs.min.js": "7604d8c31bec4f134b0d15c2d80b1d095ea18af005354f439f14291fcd7b4168",
   "icon-192.png": "6e0d7df8780df127a889202cd1ebcfb313e00d9e1f1b5931fa871fe88b0e0d7e",
   "icon-512.png": "6793f438dd37088b57df4760ab1a0a059801bdc5e9caf3b5108539d54d31605e",
